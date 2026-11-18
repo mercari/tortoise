@@ -21,4 +21,5 @@ const (
 	RestartRollout       = "RestartRollout"
 
 	WarningHittingHardMaxReplicaLimit = "HitHardMaxReplicaLimit"
+	WarningReplicaValidation          = "ReplicaValidationWarning"
 )
