@@ -5,7 +5,10 @@ on:
     branches:
       - main
     types: [opened, synchronize, reopened]
-  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
 
 jobs:
   build-tortoise-pr:
